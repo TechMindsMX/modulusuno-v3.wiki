@@ -89,6 +89,8 @@ modulus{
   loanCreate='services/integra/tx/transferFunds'
   integratorTransactions='services/integra/tx/integradora'
   integratorBalance='services/account'
+  stpPayerAccount="6461801324"
+  subAccountUser='services/integra/subAccountUser'
   invoice='emisor'
 }
 
