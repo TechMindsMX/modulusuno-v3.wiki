@@ -110,3 +110,20 @@ slack.token = ""
 slack.channelName = ""
 slack.active = true
 ```
+
+
+Variables de Entorno necesarias
+
+```shell
+export SECRET_KEY_BASE=""
+export AWS_ACCESS_KEY_ID=""
+export AWS_SECRET_ACCESS_KEY=""
+export AWS_BUCKET_NAME=""
+export AWS_BUCKET_REGION=""
+export NGINX_LOCAL="/Users/makingdevs/Documents/"
+export DOMAIN_BASE_URL="-qa.modulusuno.com"
+
+export VALUE_HOST_IP=34.197.222.71
+export HOST_ZONE_ID=""
+export DIRECTORY_TEMP_FILES="/Users/makingdevs/Downloads/"
+```
