@@ -105,3 +105,11 @@ Resource del context del tomcat
     dataSource.user="user"
     dataSource.password="password" />
 ```
+
+Agregar los siguientes jars al tomcat
+
+```shell
+wget http://central.maven.org/maven2/com/zaxxer/HikariCP/2.6.2/HikariCP-2.6.2.jar
+wget http://central.maven.org/maven2/org/slf4j/slf4j-api/1.7.25/slf4j-api-1.7.25.jar
+wget http://central.maven.org/maven2/mysql/mysql-connector-java/5.1.42/mysql-connector-java-5.1.42.jar
+```
