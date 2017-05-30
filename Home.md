@@ -43,16 +43,12 @@ emailer{
 recovery.register="${grails.server.url}/confirmation?token="
 recovery.forgot="${grails.server.url}/recovery/show?token="
 
-first.access.register="${grails.server.url}/activation?token="
-
-accepting.integrated="${grails.server.url}/company/show/"
-rejected.integrated="${grails.server.url}/company/rejected/"
-rejected.manager.integrated="${grails.server.url}/managerApplication/show/"
-depositOrder.confirm.order ="${grails.server.url}/depositOrder/confirmDepositOrder/"
-cashOutOrder.url="${grails.server.url}/cashOutOrder/show/"
 iva=16
 speiFee=8.50
 folio.serie='B'
+
+finalTransfer='0 0 1 ? JAN-DEC TUE-SAT'
+fixedCommission='0 0 2 ? JAN-DEC SUN-SAT'
 
 sepomex {
   url='https://sepomex.modulusuno.com/sepomex/'
@@ -67,24 +63,49 @@ modulus{
   secret=''
   grant='password'
   token='oauth/token'
-  users='services/integra/users'
-  cashin='services/integra/tx/cashin'
   facturaCreate='factura/create'
   showFactura='emisor/#rfc/facturas/#file'
+  showAccuse='emisor/#rfc/canceladas/#file'
   cancelFactura='factura/cancel'
-  cashout='services/integra/stp/cashout'
-  receiptCreate='services/integra/tx/feesReceipt'
-  loanCreate='services/integra/tx/transferFunds'
-  integratorTransactions='services/integra/tx/integradora'
-  integratorBalance='services/account'
-  stpPayerAccount="6461801324"
-  subAccountUser='services/integra/subAccountUser'
+  stpPayerAccount=""
   invoice='emisor'
+  updateSerieForEmitter='emisor/updateSerie/#rfc'
 }
 
-slack.token = ""
-slack.channelName = ""
-slack.active = true
+stp {
+  jks = "/home/ec2-user/.modulusuno/stp/prueba.jks"
+  username = "prueba"
+  password = "12345678"
+  institutionOperation = "90646"
+  typeAccount = "40"
+  urls {
+    payOrder = "http://demo.stpmex.com:7004/speidemo/webservices/SpeiServices"
+  }
+}
+
+m1emitter {
+  rfc='AAA010101AAA'
+  businessName='TECHMINDS S.A. DE C.V.'
+  stpClabe="646180132400000007"
+  address {
+    street='Calzada Las Águilas'
+    streetNumber='2370'
+    suite=''
+    zipCode='01820'
+    colony='Lomas de Axomiatla'
+    neighboorhood=''
+    country='México'
+    city='Ciudad de México'
+    town='Álvaro Obregón'
+    federalEntity='Ciudad de México'
+  }
+}
+
+quartz {
+  autoStartup = true
+  jdbcStore = false
+}
+
 ```
 
 
