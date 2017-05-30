@@ -4,31 +4,7 @@ Welcome to the modulusuno-v3 wiki!
 
 ```groovy
 dataSource {
-  pooled = true
-  dbCreate = "none"
-  driverClassName = "com.mysql.jdbc.Driver"
-  username = "makingdevs"
-  password = "makingdevs"
-  url = "jdbc:mysql://localhost/modulusuno_web_development"
-  properties {
-    jmxEnabled = true
-    initialSize = 5
-    maxActive = 50
-    minIdle = 5
-    maxIdle = 25
-    maxWait = 10000
-    maxAge = 10 * 60000
-    timeBetweenEvictionRunsMillis = 5000
-    minEvictableIdleTimeMillis = 60000
-    validationQuery = "SELECT 1"
-    validationQueryTimeout = 3
-    validationInterval = 15000
-    testOnBorrow = true
-    testWhileIdle = true
-    testOnReturn = false
-    jdbcInterceptors = "ConnectionState"
-    defaultTransactionIsolation = java.sql.Connection.TRANSACTION_READ_COMMITTED
-  }
+  jndiName="java:comp/env/jdbc/modulusuno"
 }
 
 grails.plugin.awssdk.accessKey = ""
@@ -112,16 +88,20 @@ slack.active = true
 ```
 
 
-Variables de Entorno necesarias
+Resource del context del tomcat
 
-```shell
-export AWS_ACCESS_KEY_ID=""
-export AWS_SECRET_ACCESS_KEY=""
-
-export NGINX_LOCAL="/Users/makingdevs/Documents/"
-export DOMAIN_BASE_URL="-qa.modulusuno.com"
-
-export VALUE_HOST_IP=34.197.222.71
-export HOST_ZONE_ID=""
-export DIRECTORY_TEMP_FILES="/Users/makingdevs/Downloads/"
+```xml
+<Resource name="jdbc/modulusuno" auth="Container"
+    factory="com.zaxxer.hikari.HikariJNDIFactory"
+    type="javax.sql.DataSource"
+    minimumIdle="5" 
+    maximumPoolSize="10"
+    connectionTimeout="300000"
+    jdbcUrl="jdbc:mysql://localhost/base-datos"
+    dataSourceClassName="com.mysql.jdbc.jdbc2.optional.MysqlDataSource"
+    dataSource.serverName="localhost"
+    dataSource.port="3306"
+    dataSource.databaseName="base-datos"
+    dataSource.user="user"
+    dataSource.password="password" />
 ```
