@@ -6,44 +6,44 @@
   * /corporate/users?id="${session.corporate.id}" -- Lista de Usuarios
   * /dashboard/index -- Todas las Empresas
 
-Administración
-  /company/show?id=${session.company} -- Mi Empresa
-  /company/accountStatement -- Estado de Cuenta
-  /company/pendingAccounts --  Cuentas por Cobrar/Pagar
-  /company/pastDuePortfolio -- Cartera Vencida
-Registros
-  /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.CLIENTE}" -- Alta Cliente
-  /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.PROVEEDOR}" -- Alta Proveedor
-  /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.EMPLEADO}" -- Alta Empleado
-  /product/create -- Alta Producto/Servicio
-  /businessEntity/index -- Lista de Relaciones Comerciales
-  /product/index -- Mis Productos/Servicios
+* Administración
+  * /company/show?id=${session.company} -- Mi Empresa
+  * /company/accountStatement -- Estado de Cuenta
+  * /company/pendingAccounts --  Cuentas por Cobrar/Pagar
+  * /company/pastDuePortfolio -- Cartera Vencida
+* Registros
+  * /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.CLIENTE}" -- Alta Cliente
+  * /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.PROVEEDOR}" -- Alta Proveedor
+  * /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.EMPLEADO}" -- Alta Empleado
+  * /product/create -- Alta Producto/Servicio
+  * /businessEntity/index -- Lista de Relaciones Comerciales
+  * /product/index -- Mis Productos/Servicios
 
-/dashboard/jobs -- Consultas
+* /dashboard/jobs -- Consultas
 
-Tesorero / Contador
-  /dashboard/jobs -- Ejecuciones
-  /payment/conciliation -- Conciliación de Cobros
-  /company/accountStatement -- Estado de Cuenta
+* Tesorero / Contador
+  * /dashboard/jobs -- Ejecuciones
+  * /payment/conciliation -- Conciliación de Cobros
+  * /company/accountStatement -- Estado de Cuenta
 
-Operaciones
-  Retiros 
-    /cashOutOrder/create -- Nueva
-    /cashOutOrder/list -- Listado
-  Órdenes de Venta
-    /saleOrder/create -- Nueva
-    /saleOrder/list -- Listado
-  Órdenes de Compra
-    /purchaseOrder/create -- Nueva
-    /purchaseOrder/list -- Listado
-  Reembolsos a Empleados
-    /purchaseOrder/createMoneyBackOrder -- Nueva
-    /purchaseOrder/listMoneyBackOrders --Listado
-  Recibo de Honorarios
-    /feesReceipt/list -- Todas
-    /feesReceipt/list?status=CREADA -- Creadas
-  /movimientosBancarios -- Movimiento
-  /movimientosBancarios/multiMovimientos -- Subir Movimientos Bancarios
+* Operaciones
+  * Retiros 
+    * /cashOutOrder/create -- Nueva
+    * /cashOutOrder/list -- Listado
+  * Órdenes de Venta
+    * /saleOrder/create -- Nueva
+    * /saleOrder/list -- Listado
+  * Órdenes de Compra
+    * /purchaseOrder/create -- Nueva
+    * /purchaseOrder/list -- Listado
+  * Reembolsos a Empleados
+    * /purchaseOrder/createMoneyBackOrder -- Nueva
+    * /purchaseOrder/listMoneyBackOrders --Listado
+  * Recibo de Honorarios
+    * /feesReceipt/list -- Todas
+    * /feesReceipt/list?status=CREADA -- Creadas
+  * /movimientosBancarios -- Movimiento
+  * /movimientosBancarios/multiMovimientos -- Subir Movimientos Bancarios
 
-Autorizador
-  /dashboard/authorizations -- Autorizaciones
+* Autorizador
+  * /dashboard/authorizations -- Autorizaciones
