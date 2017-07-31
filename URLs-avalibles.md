@@ -3,8 +3,8 @@
 * Corporativo
   * /corporate/addCompany?id="${session.corporate.id}" -- Crear Nueva Empresa
   * /corporate/addUser?id="${session.corporate.id}" -- Alta Usuario
-  /corporate/users?id="${session.corporate.id}" -- Lista de Usuarios
-  /dashboard/index -- Todas las Empresas
+  * /corporate/users?id="${session.corporate.id}" -- Lista de Usuarios
+  * /dashboard/index -- Todas las Empresas
 
 Administración
   /company/show?id=${session.company} -- Mi Empresa
