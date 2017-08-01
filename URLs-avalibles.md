@@ -1,20 +1,20 @@
 #URLs disponibles
 
 * Corporativo
-  * /corporate/addCompany?id="${session.corporate.id}" -- Crear Nueva Empresa
-  * /corporate/addUser?id="${session.corporate.id}" -- Alta Usuario
-  * /corporate/users?id="${session.corporate.id}" -- Lista de Usuarios
+  * /corporate/addCompany  "?id=${session.corporate.id}" -- Crear Nueva Empresa
+  * /corporate/addUser  "?id=${session.corporate.id}" -- Alta Usuario
+  * /corporate/users  "?id=${session.corporate.id}" -- Lista de Usuarios
   * /dashboard/index -- Todas las Empresas
 
 * Administración
-  * /company/show?id=${session.company} -- Mi Empresa
+  * /company/show  "?id=${session.company}" -- Mi Empresa
   * /company/accountStatement -- Estado de Cuenta
   * /company/pendingAccounts --  Cuentas por Cobrar/Pagar
   * /company/pastDuePortfolio -- Cartera Vencida
 * Registros
-  * /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.CLIENTE}" -- Alta Cliente
-  * /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.PROVEEDOR}" -- Alta Proveedor
-  * /businessEntity/create?clientProviderType="${com.modulus.uno.LeadType.EMPLEADO}" -- Alta Empleado
+  * /businessEntity/create  "?clientProviderType=${com.modulus.uno.LeadType.CLIENTE}" -- Alta Cliente
+  * /businessEntity/create  "?clientProviderType=${com.modulus.uno.LeadType.PROVEEDOR}" -- Alta Proveedor
+  * /businessEntity/create  "?clientProviderType=${com.modulus.uno.LeadType.EMPLEADO}" -- Alta Empleado
   * /product/create -- Alta Producto/Servicio
   * /businessEntity/index -- Lista de Relaciones Comerciales
   * /product/index -- Mis Productos/Servicios
