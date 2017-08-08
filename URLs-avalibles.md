@@ -44,6 +44,9 @@
     * /feesReceipt/list?status=CREADA -- Creadas
   * /movimientosBancarios -- Movimiento
   * /movimientosBancarios/multiMovimientos -- Subir Movimientos Bancarios
+  * Nómina
+    * /prePaysheet/create -- Crear Pre-Nómina
+    * /prePaysheet/list -- Lista de Pre-Nóminas
 
 * Autorizador
   * /dashboard/authorizations -- Autorizaciones
