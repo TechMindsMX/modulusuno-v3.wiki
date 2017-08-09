@@ -18,6 +18,7 @@
   * /product/create -- Alta Producto/Servicio
   * /businessEntity/index -- Lista de Relaciones Comerciales
   * /product/index -- Mis Productos/Servicios
+  * /businessEntity/massiveRegistration -- Alta Masiva de Relaciones Comerciales
 
 * /dashboard/jobs -- Consultas
 
