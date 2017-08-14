@@ -48,6 +48,7 @@
   * Nómina
     * /prePaysheet/create -- Crear Pre-Nómina
     * /prePaysheet/list -- Lista de Pre-Nóminas
+    * /paysheet/list -- Lista de Nóminas
 
 * Autorizador
   * /dashboard/authorizations -- Autorizaciones
