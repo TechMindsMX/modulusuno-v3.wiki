@@ -109,28 +109,3 @@ quartz {
 ```
 
 
-Resource del context del tomcat
-
-```xml
-<Resource name="jdbc/modulusuno" auth="Container"
-    factory="com.zaxxer.hikari.HikariJNDIFactory"
-    type="javax.sql.DataSource"
-    minimumIdle="5" 
-    maximumPoolSize="10"
-    connectionTimeout="300000"
-    jdbcUrl="jdbc:mysql://localhost/base-datos"
-    dataSourceClassName="com.mysql.jdbc.jdbc2.optional.MysqlDataSource"
-    dataSource.serverName="localhost"
-    dataSource.port="3306"
-    dataSource.databaseName="base-datos"
-    dataSource.user="user"
-    dataSource.password="password" />
-```
-
-Agregar los siguientes jars al tomcat
-
-```shell
-wget http://central.maven.org/maven2/com/zaxxer/HikariCP/2.6.2/HikariCP-2.6.2.jar
-wget http://central.maven.org/maven2/org/slf4j/slf4j-api/1.7.25/slf4j-api-1.7.25.jar
-wget http://central.maven.org/maven2/mysql/mysql-connector-java/5.1.42/mysql-connector-java-5.1.42.jar
-```
