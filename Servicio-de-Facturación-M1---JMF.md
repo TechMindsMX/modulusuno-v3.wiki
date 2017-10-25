@@ -2,7 +2,24 @@
 Para los clientes de JMF, quienes requieren tener la posibilidad de disponer de ciertas cantidades de su cuenta empresarial y poder justificarlo fiscalmente, el Servicio de Facturación M1-JMF les permite solicitar las facturas correspondientes que sustenten la cantidad a disponer de su cuenta empresarial.
 
 Para JMF, quien brinda el servicio de facturación a través de sus empresas definidas para tal fin, y que requiere tener control sobre las comisiones correspondientes a cada factura emitida, el Servicio de Facturación M1-JMF le permite emitir la factura correspondiente a una solicitud y registrar las comisiones asociadas a dicha factura, las cuáles fueron previamente establecidas para el cliente solicitante.
+
 Además, este Servicio, permite realizar el pago proporcional a los comisionistas, mediante alguna de las opciones de pago disponibles (mediante factura, recibo de honorarios, pago de nómina*, efectivo/cheque). Dicho pago, puede realizarse por cada factura asociada, o bien, por las facturas asociadas en un período de tiempo especificado. Los comisionistas y sus porcentajes se definen previamente en el Servicio de Facturación M1-JMF.
 
 ## Solicitar una factura
-Como usuario "cliente" quiero solicitar una factura por un monto para poder disponer de dicho monto menos las comisiones
+Como usuario "cliente" quiero solicitar a JMF que me expida una factura por un monto para poder disponer de dicho monto menos las comisiones
+
+## Procesar una solicitud de factura
+
+Como usuario "operador de facturación" quiero visualizar las solicitudes de factura y generar la orden de venta correspondiente para enviarla a autorización
+
+## Registrar comisiones al timbrar una factura asociada a una solicitud de servicio de facturación
+
+Como usuario "ejecutor", quiero que se registren las comisiones correspondientes a los comisionistas, cuando ejecute una orden de venta de un servicio de facturación para generar la factura asociada, para llevar el control de dichas comisiones y poder efectuar el pago correspondiente.
+
+## Listar comisiones de un comisionista
+
+Como usuario "operador de facturación" quiero listar las comisiones asociadas a un comisionista de servicios de facturación en un período determinado para poder generar el pago de dichas comisiones
+
+## Generar pago de comisiones de un comisionista de tipo orden de compra
+
+Como usuario "operador de facturación" quiero generar una orden de c
