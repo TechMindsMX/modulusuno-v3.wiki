@@ -10,7 +10,7 @@ Como usuario "cliente" quiero solicitar a JMF que me expida una factura por un m
 
 ## Procesar una solicitud de factura
 
-Como usuario "operador de facturación" quiero visualizar las solicitudes de factura y generar la orden de venta correspondiente para enviarla a autorización
+Como usuario "operador de facturación" quiero visualizar las solicitudes de factura y generar la orden de venta correspondiente indicando la empresa a utilizar como emisora de la factura, para enviarla a autorización
 
 ## Registrar comisiones al timbrar una factura asociada a una solicitud de servicio de facturación
 
@@ -20,6 +20,10 @@ Como usuario "ejecutor", quiero que se registren las comisiones correspondientes
 
 Como usuario "operador de facturación" quiero listar las comisiones asociadas a un comisionista de servicios de facturación en un período determinado para poder generar el pago de dichas comisiones
 
-## Generar pago de comisiones de un comisionista de tipo orden de compra
+## Generar pago de comisiones de un comisionista de tipo orden de compra/recibo de honorarios
 
-Como usuario "operador de facturación" quiero generar una orden de c
+Como usuario "operador de facturación" quiero generar el pago de comisiones de un período determinado generando una orden de compra/recibo de honorarios por el monto total de las comisiones del período, indicando la empresa a utilizar para generarla, para enviarla a autorización
+
+## Conciliar comisiones de un comisionista vinculadas a una orden de compra/recibo de honorarios
+
+Como usuario "tesorero", quiero que al pagar una orden de compra/recibo de honorarios asociada a un pago de comisiones, las comisiones vinculadas a dicha orden queden con estatus de pagada, para cerrar el pago de comisiones de un comisionista
