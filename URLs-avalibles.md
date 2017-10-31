@@ -50,5 +50,9 @@
     * /prePaysheet/list -- Lista de Pre-Nóminas
     * /paysheet/list -- Lista de Nóminas
 
+  * Contratos de Nómina
+    * /paysheetContract/create -- Nuevo contrato
+    * /paysheetContract/list -- Lista de Contratos
+
 * Autorizador
   * /dashboard/authorizations -- Autorizaciones
