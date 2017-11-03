@@ -54,5 +54,9 @@
     * /paysheetContract/create -- Nuevo contrato
     * /paysheetContract/list -- Lista de Contratos
 
+  * Contratos de Cotización
+    * /quotationContract/create -- Nuevo Contrato de Cotización
+    * /quotationContract -- Lista de Contratos de Cotización
+
 * Autorizador
   * /dashboard/authorizations -- Autorizaciones
