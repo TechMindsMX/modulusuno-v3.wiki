@@ -57,6 +57,8 @@
   * Contratos de Cotización
     * /quotationContract/create -- Nuevo Contrato de Cotización
     * /quotationContract -- Lista de Contratos de Cotización
+  * Solicitudes de Cotización
+    * /quotationRequest/create -- Nueva Solicitud de Cotización
 
 * Autorizador
   * /dashboard/authorizations -- Autorizaciones
