@@ -1,5 +1,8 @@
 #URLs disponibles
 
+* Traspaso Final Manual
+  * /managerApplication/executeFinalTransaction -- Ejecutar Proceso de Traspaso Final
+
 * Corporativo
   * /corporate/addCompany  "?id=${session.corporate.id}" -- Crear Nueva Empresa
   * /corporate/addUser  "?id=${session.corporate.id}" -- Alta Usuario
