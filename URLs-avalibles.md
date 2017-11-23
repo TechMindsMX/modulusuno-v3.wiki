@@ -59,13 +59,19 @@
     * /quotationContract -- Lista de Contratos de Cotización
 
   * Solicitudes de Cotización
-    * /quotationRequest/create -- Nueva Solicitud de Cotización
+    * /quotationRequest/create -- Solicitar Cotización
+    * /quotationRequest -- Lista de Cotizaciones
+
+  * Pagos de Cotizaciones
+    * /quotationPaymentRequest/create -- Solicitar Pago de Cotización
+    * /quotationPaymentRequest -- Lista de Pagos
 
   * Saldos de Cotizaciones
     * /quotationContract/chooseClientForBalance -- Consultar Saldo
  
-  * Reportes
+  * Reportes de Cotizaciones
     * /quotationContract/generalBalance -- Balance General
     * /quotationContract/feeIncome  -- Comisiones
+
 * Autorizador
   * /dashboard/authorizations -- Autorizaciones
