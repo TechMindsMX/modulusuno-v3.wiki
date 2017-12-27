@@ -55,6 +55,8 @@
     * /prePaysheet/list -- Lista de Pre-Nóminas
     * /paysheet/list -- Lista de Nóminas
 
+    * /paysheet/simulatorPaysheet
+
   * Contratos de Nómina
     * /paysheetContract/create -- Nuevo contrato
     * /paysheetContract/list -- Lista de Contratos
