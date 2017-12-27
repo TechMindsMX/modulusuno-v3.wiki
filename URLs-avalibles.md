@@ -22,6 +22,8 @@
   * /businessEntity/index -- Lista de Relaciones Comerciales
   * /product/index -- Mis Productos/Servicios
   * /businessEntity/massiveRegistration -- Alta Masiva de Relaciones Comerciales
+  
+  * /unitType -- Tipos de Unidad
 
 * /dashboard/jobs -- Consultas
 
