@@ -2,6 +2,7 @@
 
 * Traspaso Final Manual
   * /managerApplication/executeFinalTransaction -- Ejecutar Proceso de Traspaso Final
+  * /managerApplication/queryFinalTransactionResult -- Consultar Resultados de Traspaso Final
 
 * Corporativo
   * /corporate/addCompany  "?id=${session.corporate.id}" -- Crear Nueva Empresa
