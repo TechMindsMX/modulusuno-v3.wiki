@@ -83,3 +83,6 @@
 
 * Autorizador
   * /dashboard/authorizations -- Autorizaciones
+
+* Empleado
+  * /paysheetEmployee/choosePaysheetToShowReceiptsForCurrentUser -- Consultar Recibos de Nómina
