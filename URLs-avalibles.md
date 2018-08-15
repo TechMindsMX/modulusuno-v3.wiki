@@ -86,3 +86,7 @@
 
 * Empleado
   * /paysheetEmployee/choosePaysheetToShowReceiptsForCurrentUser -- Consultar Recibos de Nómina
+
+* Grupos de Relaciones Comerciales
+  * /businessEntitiesGroup/list -- Lista de Grupos
+  * /businessEntitiesGroup/create -- Nuevo Grupo
